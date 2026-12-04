@@ -97,12 +97,12 @@
 
 【確認済み】 URL、ページの更新日、RSSのGMT、見出し。消さない。
 http://www.city.matsuyama.ehime.jp/shisei/zaisei/yosan/R8_12hosei.html	2026-12-04	2026-12-04 01:30	令和8年度（2026年度）　12月補正予算(案)を公表します
+http://www.city.matsuyama.ehime.jp/shisei/saiyojoho/rinji/kangohokenshi/R9kangosi.html	2026-12-04	2026-12-04 01:00	看護師（フルタイム／令和9年度（2027年度）会計年度任用職員）を募集します【保育・幼稚園課】
 http://www.city.matsuyama.ehime.jp/shisei/saiyojoho/rinji/kangohokenshi/R9hokensi.html	2026-12-04	2026-12-04 01:00	保健師（パートタイム／令和9年度（2027年度）会計年度任用職員）を募集します【保育・幼稚園課】
 http://www.city.matsuyama.ehime.jp/shisei/saiyojoho/rinji/hoikuyoutien/R9kosodatenakajima.html	2026-12-04	2026-12-04 01:00	子育て支援員（パートタイム／令和9年度(2027年度)会計年度任用職員）（中島こども園勤務）を募集します【保育・幼稚園課】
 http://www.city.matsuyama.ehime.jp/shisei/saiyojoho/rinji/sagyouin/R9sagyouin.html	2026-12-04	2026-12-04 01:00	作業員（パートタイム／令和9年度（2027年度）会計年度任用職員）を募集します【保育・幼稚園課】
 http://www.city.matsuyama.ehime.jp/shisei/saiyojoho/rinji/jimu/R9jimuhojohoiku.html	2026-12-04	2026-12-04 00:30	事務補助職員（パートタイム／令和9年度（2027年度）会計年度任用職員）を募集します【保育・幼稚園課】
 http://www.city.matsuyama.ehime.jp/kurashi/iryo/hokenyobo/kansensho/kaigai/kaigaikansenshou.html	2026-12-04	2026-12-04 00:30	年末年始の海外旅行では感染症に注意しましょう
-http://www.city.matsuyama.ehime.jp/shisei/saiyojoho/rinji/kangohokenshi/R9kangosi.html	2026-12-04	2026-12-04 01:00	看護師（フルタイム／令和9年度（2027年度）会計年度任用職員）を募集します【保育・幼稚園課】
 http://www.city.matsuyama.ehime.jp/shisei/saiyojoho/rinji/hoikuyoutien/R9kosodate.html	2026-12-04	2026-12-04 00:30	子育て支援員（パートタイム／令和9年度（2027年度）会計年度任用職員）を募集します【保育・幼稚園課】
 http://www.city.matsuyama.ehime.jp/shisei/saiyojoho/rinji/eiyousityouriin/R9tyouriin.html	2026-12-04	2026-12-04 00:00	調理員（フルタイム／パートタイム／令和9年度(2027年度)会計年度任用職員）を募集します【保育・幼稚園課】
 http://www.city.matsuyama.ehime.jp/shisei/saiyojoho/rinji/hoikuyoutien/R9hoikusi.html	2026-12-04	2026-12-04 00:00	保育士（フルタイム／パートタイム／令和9年度（2026年度）会計年度任用職員）を募集します【保育・幼稚園課】
