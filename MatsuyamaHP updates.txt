@@ -1,32 +1,32 @@
 松山市公式HP 更新情報（RSS上位30件）
-最終確認: 2026-12-09
+最終確認: 2026-12-10
 出典: https://www.city.matsuyama.ehime.jp/rss_news.xml
 日時はRSSのGMT表記
 掲載条件: ボードにはページの「更新日」が昨日または今日のものを出す。確認済みと同じ更新日の再掲や、RSSの順位の変化だけでは出さない。
 
-1. 2026-12-08 23:30 松山市自殺対策推進委員会の委員を募集します
+1. 2026-12-08 23:30 第4回就労移行支援 OPEN DAYを開催します
+   http://www.city.matsuyama.ehime.jp/kurashi/fukushi/shogai/sonota/shurouikou_open-day4.html
+   更新日: 2026-12-09
+2. 2026-12-08 23:30 松山市自殺対策推進委員会の委員を募集します
    http://www.city.matsuyama.ehime.jp/bosyu/jisatutaisakuiinn.html
    更新日: 2026-12-09
-2. 2026-12-08 15:00 年末年始の診療体制をお知らせします（2026年12月29日から2027年1月3日）
+3. 2026-12-08 15:00 年末年始の診療体制をお知らせします（2026年12月29日から2027年1月3日）
    http://www.city.matsuyama.ehime.jp/kurashi/iryo/kyubyokyukyu/sinryotaisei.html
    更新日: 2026-12-09
-3. 2026-12-08 15:00 オンライン診療のご案内をします（2026年12月31日8時～2027年1月4日8時）
+4. 2026-12-08 15:00 オンライン診療のご案内をします（2026年12月31日8時～2027年1月4日8時）
    http://www.city.matsuyama.ehime.jp/kurashi/iryo/kyubyokyukyu/onlineshinryou.html
    更新日: 2026-12-09
-4. 2026-12-07 01:30 第10回議会報告会の参加者を募集します
+5. 2026-12-07 01:30 第10回議会報告会の参加者を募集します
    http://www.city.matsuyama.ehime.jp/bosyu/10thgikaihoukokukai.html
    更新日: 2026-12-07
-5. 2026-12-07 01:00 令和8年度松山市消防職員（初級）採用試験の第3次試験合格者を発表します
+6. 2026-12-07 01:00 令和8年度松山市消防職員（初級）採用試験の第3次試験合格者を発表します
    http://www.city.matsuyama.ehime.jp/shisei/saiyojoho/seikibosyu/goukaku/R8sbsyokyu3.html
    更新日: 2026-12-07
-6. 2026-12-07 01:00 【令和8年度(2026年度)正規職員】事務職初級などの第3次試験合格者と実務経験者の第2次試験合格者を発表します
+7. 2026-12-07 01:00 【令和8年度(2026年度)正規職員】事務職初級などの第3次試験合格者と実務経験者の第2次試験合格者を発表します
    http://www.city.matsuyama.ehime.jp/shisei/saiyojoho/seikibosyu/goukaku/R8shokyu3.html
    更新日: 2026-12-07
-7. 2026-12-07 00:30 教育指導員（フルタイム／令和8年度(2026年度）会計年度任用職員）を募集します（教育支援センター事務所）
+8. 2026-12-07 00:30 教育指導員（フルタイム／令和8年度(2026年度）会計年度任用職員）を募集します（教育支援センター事務所）
    http://www.city.matsuyama.ehime.jp/shisei/saiyojoho/rinji/sonohoka/R8kyshien_kyouiku_1.html
-   更新日: 2026-12-07
-8. 2026-12-06 15:00 特別支援教育指導員（フルタイム・パートタイム／令和9年度松山市会計年度任用職員）を募集します（学校教育課）
-   http://www.city.matsuyama.ehime.jp/shisei/saiyojoho/rinji/sonohoka/sidouin.html
    更新日: 2026-12-07
 9. 2026-12-05 20:30 第25回松山市民ペタンク大会を延期します
    http://www.city.matsuyama.ehime.jp/kanko/event/bunka/spocity20261206.html
@@ -96,6 +96,7 @@
    更新日: 2026-11-24
 
 【確認済み】 URL、ページの更新日、RSSのGMT、見出し。消さない。
+http://www.city.matsuyama.ehime.jp/bosyu/jisatutaisakuiinn.html	2026-12-09	2026-12-08 23:30	松山市自殺対策推進委員会の委員を募集します
 http://www.city.matsuyama.ehime.jp/kurashi/iryo/kyubyokyukyu/sinryotaisei.html	2026-12-09	2026-12-08 15:00	年末年始の診療体制をお知らせします（2026年12月29日から2027年1月3日）
 http://www.city.matsuyama.ehime.jp/kurashi/iryo/kyubyokyukyu/onlineshinryou.html	2026-12-09	2026-12-08 15:00	オンライン診療のご案内をします（2026年12月31日8時～2027年1月4日8時）
 http://www.city.matsuyama.ehime.jp/bosyu/10thgikaihoukokukai.html	2026-12-07	2026-12-07 01:30	第10回議会報告会の参加者を募集します
@@ -153,7 +154,6 @@ http://www.city.matsuyama.ehime.jp/kurashi/bosai/bousai/all/syusyuhouhou/2026101
 http://www.city.matsuyama.ehime.jp/bosyu/R8_open_company.html	2026-11-10	2026-11-10 03:00	令和8年 オープン市役所～1Day体験ツアー～を実施します
 http://www.city.matsuyama.ehime.jp/bosyu/mitsunowa-acd.html	2026-11-04	2026-11-04 07:00	三津浜地区シェアショップ「みつのわA・B・D区画」の出店者を募集します
 http://www.city.matsuyama.ehime.jp/kurashi/kaigohoken/koureisyashien/shien_center/hokatsuevent/202611_gyoujiyotei.html	2026-11-02	2026-11-02 08:30	令和8年（2026年）11月の地域包括支援センター行事予定を掲載しました
-http://www.city.matsuyama.ehime.jp/bosyu/jisatutaisakuiinn.html	2026-12-09	2026-12-08 23:30	松山市自殺対策推進委員会の委員を募集します
 http://www.city.matsuyama.ehime.jp/kurashi/iryo/hokenyobo/kansensho/tyuui/r8mashin.html	2026-10-23	2026-10-23 07:00	麻しん（はしか）患者の発生についてお知らせします
 http://www.city.matsuyama.ehime.jp/kurashi/kurashi/aigo/hapimaru/event/inunekojyoutokai.html	2026-11-26	2026-11-26 07:30	【県市連携事業】猫の譲渡前講習会
 http://www.city.matsuyama.ehime.jp/bosyu/tainouseiri-rfc.html	2026-11-26	2026-11-25 08:00	松山市滞納整理システム構築業務委託に関する意見招請依頼（RFC）を実施します
@@ -209,3 +209,4 @@ http://www.city.matsuyama.ehime.jp/bosyu/cyclerogaining2026.html	2026-10-16	2026
 http://www.city.matsuyama.ehime.jp/kurashi/kurashi/josuido/keikaku/kassuikiroku/kassui_20260410.html	2026-04-24	2026-10-19 08:00	渇水対策を中止しました
 http://www.city.matsuyama.ehime.jp/bosyu/furusatowalk2026.html		2026-10-18 15:00	『坂の上の雲』のまちを歩こう27 松山ふるさとウォークの参加者を募集します
 http://www.city.matsuyama.ehime.jp/shisei/jinken/jinkenishikichosa/isikityousa.html		2026-10-16 00:30	2017（平成29）年度人権問題に関する市民意識調査の結果を公表します
+http://www.city.matsuyama.ehime.jp/kurashi/fukushi/shogai/sonota/shurouikou_open-day4.html	2026-12-09	2026-12-08 23:30	第4回就労移行支援 OPEN DAYを開催します
