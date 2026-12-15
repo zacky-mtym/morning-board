@@ -4,98 +4,99 @@
 日時はRSSのGMT表記
 掲載条件: ボードにはページの「更新日」が昨日または今日のものを出す。確認済みと同じ更新日の再掲や、RSSの順位の変化だけでは出さない。
 
-1. 2026-12-15 03:00 第2回　こどもの発達に心配のある保護者のための講演会の開催します
-   http://www.city.matsuyama.ehime.jp/kurashi/iryo/bosikenko/hattaukouennkai.html
-   更新日: 2026-11-15
-2. 2026-12-14 15:00 令和8年12月1日現在の松山市の人口を掲載しました
+1. 2026-12-14 15:00 令和8年12月1日現在の松山市の人口を掲載しました
    http://www.city.matsuyama.ehime.jp/shisei/tokei/toukei.html
    更新日: 2026-12-15
-3. 2026-12-14 15:00 令和9年度学校給食費「納入額決定通知書等」に掲載する広告を募集します
+2. 2026-12-14 15:00 令和9年度学校給食費「納入額決定通知書等」に掲載する広告を募集します
    http://www.city.matsuyama.ehime.jp/bosyu/kokoku/R9kyushokukoukoku.html
    更新日: 2026-12-15
-4. 2026-12-13 23:30 第38回三津の朝市「旬・鮮・味まつり」を開催します
+3. 2026-12-13 23:30 第38回三津の朝市「旬・鮮・味まつり」を開催します
    http://www.city.matsuyama.ehime.jp/kanko/event/sonota/38asaichi.html
    更新日: 2026-12-14
-5. 2026-12-11 00:00 ひきこもりに関する講演会を開催します
+4. 2026-12-11 00:00 ひきこもりに関する講演会を開催します
    http://www.city.matsuyama.ehime.jp/kurashi/iryo/hokenyobo/kokoro/hikikomori/hikikomorikouennkai.html
    更新日: 2026-12-11
-6. 2026-12-10 15:00 松山市認定地域クラブ活動の認定要件（案）に対する意見を募集します
+5. 2026-12-10 15:00 松山市認定地域クラブ活動の認定要件（案）に対する意見を募集します
    http://www.city.matsuyama.ehime.jp/kurashi/kosodate/taiiku-hoken/tyugakubukatu/chiikiclub_pubcom.html
    更新日: 2026-12-11
-7. 2026-12-10 08:00 オンライン診療のご案内をします（2026年12月31日8時～2027年1月4日8時）
+6. 2026-12-10 08:00 オンライン診療のご案内をします（2026年12月31日8時～2027年1月4日8時）
    http://www.city.matsuyama.ehime.jp/kurashi/iryo/kyubyokyukyu/onlineshinryou.html
    更新日: 2026-12-10
-8. 2026-12-08 23:30 第4回就労移行支援 OPEN DAYを開催します
+7. 2026-12-08 23:30 第4回就労移行支援 OPEN DAYを開催します
    http://www.city.matsuyama.ehime.jp/kurashi/fukushi/shogai/sonota/shurouikou_open-day4.html
    更新日: 2026-12-09
-9. 2026-12-08 23:30 松山市自殺対策推進委員会の委員を募集します
+8. 2026-12-08 23:30 松山市自殺対策推進委員会の委員を募集します
    http://www.city.matsuyama.ehime.jp/bosyu/jisatutaisakuiinn.html
    更新日: 2026-12-09
-10. 2026-12-08 15:00 年末年始の診療体制をお知らせします（2026年12月29日から2027年1月3日）
+9. 2026-12-08 15:00 年末年始の診療体制をお知らせします（2026年12月29日から2027年1月3日）
    http://www.city.matsuyama.ehime.jp/kurashi/iryo/kyubyokyukyu/sinryotaisei.html
    更新日: 2026-12-09
-11. 2026-12-07 01:30 第10回議会報告会の参加者を募集します
+10. 2026-12-07 01:30 第10回議会報告会の参加者を募集します
    http://www.city.matsuyama.ehime.jp/bosyu/10thgikaihoukokukai.html
    更新日: 2026-12-07
-12. 2026-12-07 01:00 令和8年度松山市消防職員（初級）採用試験の第3次試験合格者を発表します
+11. 2026-12-07 01:00 令和8年度松山市消防職員（初級）採用試験の第3次試験合格者を発表します
    http://www.city.matsuyama.ehime.jp/shisei/saiyojoho/seikibosyu/goukaku/R8sbsyokyu3.html
    更新日: 2026-12-07
-13. 2026-12-07 01:00 【令和8年度(2026年度)正規職員】事務職初級などの第3次試験合格者と実務経験者の第2次試験合格者を発表します
+12. 2026-12-07 01:00 【令和8年度(2026年度)正規職員】事務職初級などの第3次試験合格者と実務経験者の第2次試験合格者を発表します
    http://www.city.matsuyama.ehime.jp/shisei/saiyojoho/seikibosyu/goukaku/R8shokyu3.html
    更新日: 2026-12-07
-14. 2026-12-07 00:30 教育指導員（フルタイム／令和8年度(2026年度）会計年度任用職員）を募集します（教育支援センター事務所）
+13. 2026-12-07 00:30 教育指導員（フルタイム／令和8年度(2026年度）会計年度任用職員）を募集します（教育支援センター事務所）
    http://www.city.matsuyama.ehime.jp/shisei/saiyojoho/rinji/sonohoka/R8kyshien_kyouiku_1.html
    更新日: 2026-12-07
-15. 2026-12-05 20:30 第25回松山市民ペタンク大会を延期します
+14. 2026-12-05 20:30 第25回松山市民ペタンク大会を延期します
    http://www.city.matsuyama.ehime.jp/kanko/event/bunka/spocity20261206.html
    更新日: 2026-12-06
-16. 2026-12-04 01:30 令和8年度（2026年度）　12月補正予算(案)を公表します
+15. 2026-12-04 01:30 令和8年度（2026年度）　12月補正予算(案)を公表します
    http://www.city.matsuyama.ehime.jp/shisei/zaisei/yosan/R8_12hosei.html
    更新日: 2026-12-04
-17. 2026-12-04 01:00 看護師（フルタイム／令和9年度（2027年度）会計年度任用職員）を募集します【保育・幼稚園課】
+16. 2026-12-04 01:00 看護師（フルタイム／令和9年度（2027年度）会計年度任用職員）を募集します【保育・幼稚園課】
    http://www.city.matsuyama.ehime.jp/shisei/saiyojoho/rinji/kangohokenshi/R9kangosi.html
    更新日: 2026-12-04
-18. 2026-12-04 01:00 保健師（パートタイム／令和9年度（2027年度）会計年度任用職員）を募集します【保育・幼稚園課】
+17. 2026-12-04 01:00 保健師（パートタイム／令和9年度（2027年度）会計年度任用職員）を募集します【保育・幼稚園課】
    http://www.city.matsuyama.ehime.jp/shisei/saiyojoho/rinji/kangohokenshi/R9hokensi.html
    更新日: 2026-12-04
-19. 2026-12-04 01:00 子育て支援員（パートタイム／令和9年度(2027年度)会計年度任用職員）（中島こども園勤務）を募集します【保育・幼稚園課】
+18. 2026-12-04 01:00 子育て支援員（パートタイム／令和9年度(2027年度)会計年度任用職員）（中島こども園勤務）を募集します【保育・幼稚園課】
    http://www.city.matsuyama.ehime.jp/shisei/saiyojoho/rinji/hoikuyoutien/R9kosodatenakajima.html
    更新日: 2026-12-04
-20. 2026-12-04 01:00 作業員（パートタイム／令和9年度（2027年度）会計年度任用職員）を募集します【保育・幼稚園課】
+19. 2026-12-04 01:00 作業員（パートタイム／令和9年度（2027年度）会計年度任用職員）を募集します【保育・幼稚園課】
    http://www.city.matsuyama.ehime.jp/shisei/saiyojoho/rinji/sagyouin/R9sagyouin.html
    更新日: 2026-12-04
-21. 2026-12-04 00:30 事務補助職員（パートタイム／令和9年度（2027年度）会計年度任用職員）を募集します【保育・幼稚園課】
+20. 2026-12-04 00:30 事務補助職員（パートタイム／令和9年度（2027年度）会計年度任用職員）を募集します【保育・幼稚園課】
    http://www.city.matsuyama.ehime.jp/shisei/saiyojoho/rinji/jimu/R9jimuhojohoiku.html
    更新日: 2026-12-04
-22. 2026-12-04 00:30 年末年始の海外旅行では感染症に注意しましょう
+21. 2026-12-04 00:30 年末年始の海外旅行では感染症に注意しましょう
    http://www.city.matsuyama.ehime.jp/kurashi/iryo/hokenyobo/kansensho/kaigai/kaigaikansenshou.html
    更新日: 2026-12-04
-23. 2026-12-04 00:30 子育て支援員（パートタイム／令和9年度（2027年度）会計年度任用職員）を募集します【保育・幼稚園課】
+22. 2026-12-04 00:30 子育て支援員（パートタイム／令和9年度（2027年度）会計年度任用職員）を募集します【保育・幼稚園課】
    http://www.city.matsuyama.ehime.jp/shisei/saiyojoho/rinji/hoikuyoutien/R9kosodate.html
    更新日: 2026-12-04
-24. 2026-12-04 00:00 調理員（フルタイム／パートタイム／令和9年度(2027年度)会計年度任用職員）を募集します【保育・幼稚園課】
+23. 2026-12-04 00:00 調理員（フルタイム／パートタイム／令和9年度(2027年度)会計年度任用職員）を募集します【保育・幼稚園課】
    http://www.city.matsuyama.ehime.jp/shisei/saiyojoho/rinji/eiyousityouriin/R9tyouriin.html
    更新日: 2026-12-04
-25. 2026-12-04 00:00 保育士（パートタイム／令和9年度（2027年度）会計年度任用職員）（中島こども園勤務）を募集します【保育・幼稚園課】
+24. 2026-12-04 00:00 保育士（パートタイム／令和9年度（2027年度）会計年度任用職員）（中島こども園勤務）を募集します【保育・幼稚園課】
    http://www.city.matsuyama.ehime.jp/shisei/saiyojoho/rinji/hoikuyoutien/R9hoikusisimahojo.html
    更新日: 2026-12-04
-26. 2026-12-04 00:00 「第19回まつやま子ども読書フォーラム」を開催します
+25. 2026-12-04 00:00 「第19回まつやま子ども読書フォーラム」を開催します
    http://www.city.matsuyama.ehime.jp/kanko/event/bunka/dokusyoforum202701.html
    更新日: 2026-12-04
-27. 2026-12-03 08:30 ノロウイルスによる食中毒注意報を発令しました（令和9年2月10日まで）
+26. 2026-12-03 08:30 ノロウイルスによる食中毒注意報を発令しました（令和9年2月10日まで）
    http://www.city.matsuyama.ehime.jp/kurashi/kurashi/syokuhin/keikaku/20250411chuihou.html
    更新日: 2026-12-03
-28. 2026-12-03 04:30 「ご当地こなもんサミット2027in松山」の出店者を募集します
+27. 2026-12-03 04:30 「ご当地こなもんサミット2027in松山」の出店者を募集します
    http://www.city.matsuyama.ehime.jp/bosyu/konamon2027.html
    更新日: 2026-12-03
-29. 2026-12-03 02:30 幼稚園教諭（令和9年度(2027年度)フルタイム・パートタイム　会計年度任用職員）を募集します(保育・幼稚園課)
+28. 2026-12-03 02:30 幼稚園教諭（令和9年度(2027年度)フルタイム・パートタイム　会計年度任用職員）を募集します(保育・幼稚園課)
    http://www.city.matsuyama.ehime.jp/shisei/saiyojoho/rinji/hoikuyoutien/R9you_youtienkyouyu.html
    更新日: 2026-12-03
-30. 2026-12-03 01:30 幼稚園教諭・保育士(令和9年度(2026年度)フルタイム・パートタイム／会計年度任用職員)(預かり保育)を募集します（保育・幼稚園課）
+29. 2026-12-03 01:30 幼稚園教諭・保育士(令和9年度(2026年度)フルタイム・パートタイム／会計年度任用職員)(預かり保育)を募集します（保育・幼稚園課）
    http://www.city.matsuyama.ehime.jp/shisei/saiyojoho/rinji/hoikuyoutien/r9azukari.html
+   更新日: 2026-12-03
+30. 2026-12-02 23:30 事務補助職員（令和9年度(2027年度)フルタイム・パートタイム／会計年度任用職員)(市立幼稚園勤務)を募集します（保育・幼稚園課）
+   http://www.city.matsuyama.ehime.jp/shisei/saiyojoho/rinji/jimu/R9you_jimuhojo.html
    更新日: 2026-12-03
 
 【確認済み】 URL、ページの更新日、RSSのGMT、見出し。消さない。
+http://www.city.matsuyama.ehime.jp/kurashi/iryo/bosikenko/hattaukouennkai.html	2026-11-15	2026-12-15 03:00	第2回　こどもの発達に心配のある保護者のための講演会の開催します
 http://www.city.matsuyama.ehime.jp/shisei/tokei/toukei.html	2026-12-15	2026-12-14 15:00	令和8年12月1日現在の松山市の人口を掲載しました
 http://www.city.matsuyama.ehime.jp/bosyu/kokoku/R9kyushokukoukoku.html	2026-12-15	2026-12-14 15:00	令和9年度学校給食費「納入額決定通知書等」に掲載する広告を募集します
 http://www.city.matsuyama.ehime.jp/kanko/event/sonota/38asaichi.html	2026-12-14	2026-12-13 23:30	第38回三津の朝市「旬・鮮・味まつり」を開催します
@@ -144,7 +145,6 @@ http://www.city.matsuyama.ehime.jp/shisei/machizukuri/matsuyamaeki/machidukuri/e
 http://www.city.matsuyama.ehime.jp/bosyu/shieijyutaku_teiki.html	2026-11-15	2026-11-15 00:00	市営住宅の入居者を募集します（定期募集）
 http://www.city.matsuyama.ehime.jp/shisei/saiyojoho/rinji/sonohoka/R9-1kosodate.html	2026-11-12	2026-11-12 05:30	少年指導員（一般）（フルタイム／令和8年度会計年度任用職員）を募集します（子育て支援課）
 http://www.city.matsuyama.ehime.jp/kurashi/kosodate/kyoikushien/seisyonenc/r8ledkaisyu.html	2026-11-11	2026-11-11 00:00	青少年センター体育館アリーナ・体育室の照明器具LED改修工事等による施設の利用制限を行います
-http://www.city.matsuyama.ehime.jp/kurashi/iryo/bosikenko/hattaukouennkai.html	2026-11-15	2026-12-15 03:00	第2回　こどもの発達に心配のある保護者のための講演会の開催します
 http://www.city.matsuyama.ehime.jp/shisei/saiyojoho/seikibosyu/goukaku/R8sbshokyu2.html	2026-11-06	2026-11-06 05:30	令和8年度松山市消防職員（初級）採用試験の第2次試験合格者を発表します
 http://www.city.matsuyama.ehime.jp/shisei/saiyojoho/seikibosyu/goukaku/R8shokyu2.html	2026-11-06	2026-11-06 04:00	【令和8年度正規職員】事務職初級・初級土木・管理栄養士・作業員・給食調理員・事務職（障がい者）・事務職（就職氷河期世代）・事務職（実務経験者）・事務職（情報処理・実務経験者）の第2次試験合格者と実務経験者（社会福祉士・土木・機械・保育士）の第1次試験合格者を発表します
 http://www.city.matsuyama.ehime.jp/kurashi/bosai/sbbousai/sboshirase/fesuta.html	2026-11-05	2026-11-04 15:00	「みんなの消防フェスタ・防災シンポジウム2026」を開催します
