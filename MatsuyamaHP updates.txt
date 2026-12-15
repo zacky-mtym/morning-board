@@ -1,5 +1,5 @@
 松山市公式HP 更新情報（RSS上位30件）
-最終確認: 2026-12-15
+最終確認: 2026-12-16
 出典: https://www.city.matsuyama.ehime.jp/rss_news.xml
 日時はRSSのGMT表記
 掲載条件: ボードにはページの「更新日」が昨日または今日のものを出す。確認済みと同じ更新日の再掲や、RSSの順位の変化だけでは出さない。
@@ -96,7 +96,6 @@
    更新日: 2026-12-03
 
 【確認済み】 URL、ページの更新日、RSSのGMT、見出し。消さない。
-http://www.city.matsuyama.ehime.jp/kurashi/iryo/bosikenko/hattaukouennkai.html	2026-11-15	2026-12-15 03:00	第2回　こどもの発達に心配のある保護者のための講演会の開催します
 http://www.city.matsuyama.ehime.jp/shisei/tokei/toukei.html	2026-12-15	2026-12-14 15:00	令和8年12月1日現在の松山市の人口を掲載しました
 http://www.city.matsuyama.ehime.jp/bosyu/kokoku/R9kyushokukoukoku.html	2026-12-15	2026-12-14 15:00	令和9年度学校給食費「納入額決定通知書等」に掲載する広告を募集します
 http://www.city.matsuyama.ehime.jp/kanko/event/sonota/38asaichi.html	2026-12-14	2026-12-13 23:30	第38回三津の朝市「旬・鮮・味まつり」を開催します
@@ -127,6 +126,7 @@ http://www.city.matsuyama.ehime.jp/bosyu/konamon2027.html	2026-12-03	2026-12-03 
 http://www.city.matsuyama.ehime.jp/shisei/saiyojoho/rinji/hoikuyoutien/R9you_youtienkyouyu.html	2026-12-03	2026-12-03 02:30	幼稚園教諭（令和9年度(2027年度)フルタイム・パートタイム　会計年度任用職員）を募集します(保育・幼稚園課)
 http://www.city.matsuyama.ehime.jp/shisei/saiyojoho/rinji/hoikuyoutien/r9azukari.html	2026-12-03	2026-12-03 01:30	幼稚園教諭・保育士(令和9年度(2026年度)フルタイム・パートタイム／会計年度任用職員)(預かり保育)を募集します（保育・幼稚園課）
 http://www.city.matsuyama.ehime.jp/shisei/saiyojoho/rinji/jimu/R9you_jimuhojo.html	2026-12-03	2026-12-02 23:30	事務補助職員（令和9年度(2027年度)フルタイム・パートタイム／会計年度任用職員)(市立幼稚園勤務)を募集します（保育・幼稚園課）
+http://www.city.matsuyama.ehime.jp/kurashi/iryo/bosikenko/hattaukouennkai.html	2026-11-15	2026-12-15 03:00	第2回　こどもの発達に心配のある保護者のための講演会の開催します
 http://www.city.matsuyama.ehime.jp/kurashi/kurashi/hojokin/akiyajokyaku.html	2026-12-02	2026-12-02 05:00	令和8年度（2026年度）老朽危険空家除却事業補助金の受付が終了しました
 http://www.city.matsuyama.ehime.jp/kurashi/kaigohoken/koureisyashien/shien_center/hokatsuevent/2026112_gyoujiyotei.html	2026-12-01	2026-12-01 03:00	令和8年（2026年）12月　地域包括支援センター行事予定を掲載しました
 http://www.city.matsuyama.ehime.jp/kurashi/gomi/dashikata/bunbetsuhenkou.html	2026-12-01	2026-11-30 23:00	令和9年（2027年）4月1日から「ごみ分別」を変更します
