@@ -1,5 +1,5 @@
 松山市公式HP 更新情報（RSS上位30件）
-最終確認: 2026-12-21
+最終確認: 2026-12-22
 出典: https://www.city.matsuyama.ehime.jp/rss_news.xml
 日時はRSSのGMT表記
 掲載条件: ボードにはページの「更新日」が昨日または今日のものを出す。確認済みと同じ更新日の再掲や、RSSの順位の変化だけでは出さない。
@@ -96,6 +96,10 @@
    更新日: 2026-12-03
 
 【確認済み】 URL、ページの更新日、RSSのGMT、見出し。消さない。
+http://www.city.matsuyama.ehime.jp/shisei/kakukaichiran/siminbu/sisho.html	2026-12-21	2026-12-21 08:30	小野支所の通信回線障害が復旧し、通常どおり窓口業務を行います
+http://www.city.matsuyama.ehime.jp/kurashi/iryo/kyubyokyukyu/sinryotaisei.html	2026-12-21	2026-12-21 06:30	年末年始の診療体制をお知らせします（2026年12月29日から2027年1月3日）
+http://www.city.matsuyama.ehime.jp/kurashi/iryo/kyubyokyukyu/onlineshinryou.html	2026-12-21	2026-12-21 06:30	オンライン診療のご案内をします（2026年12月31日8時～2027年1月4日8時）
+http://www.city.matsuyama.ehime.jp/kurashi/fukushi/shakai/hogo/R7kouhou.html	2026-12-21	2026-12-21 03:00	年末の生活保護相談窓口を開設します
 http://www.city.matsuyama.ehime.jp/kurashi/tetsuzuki/mynumberseido/center-oyasumi.html	2026-12-21	2026-12-20 15:00	令和8年（2026年）12月29日（火曜日）から令和9年（2027年）1月3日（日曜日）は松山市マイナンバーカードセンターの休業日です
 http://www.city.matsuyama.ehime.jp/shisei/machizukuri/matsuyamaeki/machidukuri/ekimachi-project.html	2026-12-18	2026-12-18 06:00	JR松山駅周辺で「つなぐ駅まち エキマチレトロ」を開催します
 http://www.city.matsuyama.ehime.jp/kurashi/kurashi/seikatsu/kankyo/rikkuru_fleamarket.html	2026-12-18	2026-12-18 05:30	フリーマーケット「りっくるクルくるマーケット」を開催します
@@ -103,7 +107,6 @@ http://www.city.matsuyama.ehime.jp/kurashi/kurashi/seibi/anzen/r8nenmatsu.html	2
 http://www.city.matsuyama.ehime.jp/shisei/jinken/kehatsukyoiku/kenkyutaikaiR8.html	2026-12-18	2026-12-18 02:00	松山市人権教育研究大会を開催します
 http://www.city.matsuyama.ehime.jp/shisei/saiyojoho/rinji/sonohoka/r9syukucyokubosyuu.html	2026-12-18	2026-12-18 01:00	令和9年度（2027年度）　松山市会計年度任用職員（フルタイム本庁宿直職員）を募集します
 http://www.city.matsuyama.ehime.jp/kurashi/kurashi/seibi/keikaku/R8airport.html	2026-12-18	2026-12-17 23:30	松山空港駐車場の混雑緩和のためのお願いです
-http://www.city.matsuyama.ehime.jp/kurashi/iryo/kyubyokyukyu/sinryotaisei.html	2026-12-21	2026-12-21 06:30	年末年始の診療体制をお知らせします（2026年12月29日から2027年1月3日）
 http://www.city.matsuyama.ehime.jp/kurashi/kurashi/josuido/topix/ryoukinn-nenmatu.html	2026-12-17	2026-12-17 06:00	年末年始の上下水道に関する手続きについてお知らせします
 http://www.city.matsuyama.ehime.jp/shisetsu/bunka/simin/siminnkaikandaitaisi.html	2026-12-16	2026-12-16 04:00	松山市内や近隣市町の文化施設情報を更新しました
 http://www.city.matsuyama.ehime.jp/shisei/machizukuri/compact_network/toshimasuritteki.html	2026-12-16	2026-12-16 03:00	令和8年度（2026年度）「松山市都市計画マスタープラン」及び「松山市立地適正化計画」に関するアンケートを実施します
@@ -112,7 +115,6 @@ http://www.city.matsuyama.ehime.jp/bosyu/kokoku/R9kyushokukoukoku.html	2026-12-1
 http://www.city.matsuyama.ehime.jp/kanko/event/sonota/38asaichi.html	2026-12-14	2026-12-13 23:30	第38回三津の朝市「旬・鮮・味まつり」を開催します
 http://www.city.matsuyama.ehime.jp/kurashi/iryo/hokenyobo/kokoro/hikikomori/hikikomorikouennkai.html	2026-12-11	2026-12-11 00:00	ひきこもりに関する講演会を開催します
 http://www.city.matsuyama.ehime.jp/kurashi/kosodate/taiiku-hoken/tyugakubukatu/chiikiclub_pubcom.html	2026-12-11	2026-12-10 15:00	松山市認定地域クラブ活動の認定要件（案）に対する意見を募集します
-http://www.city.matsuyama.ehime.jp/kurashi/iryo/kyubyokyukyu/onlineshinryou.html	2026-12-21	2026-12-21 06:30	オンライン診療のご案内をします（2026年12月31日8時～2027年1月4日8時）
 http://www.city.matsuyama.ehime.jp/kurashi/fukushi/shogai/sonota/shurouikou_open-day4.html	2026-12-09	2026-12-08 23:30	第4回就労移行支援 OPEN DAYを開催します
 http://www.city.matsuyama.ehime.jp/bosyu/jisatutaisakuiinn.html	2026-12-09	2026-12-08 23:30	松山市自殺対策推進委員会の委員を募集します
 http://www.city.matsuyama.ehime.jp/bosyu/10thgikaihoukokukai.html	2026-12-07	2026-12-07 01:30	第10回議会報告会の参加者を募集します
@@ -222,5 +224,3 @@ http://www.city.matsuyama.ehime.jp/bosyu/cyclerogaining2026.html	2026-10-16	2026
 http://www.city.matsuyama.ehime.jp/kurashi/kurashi/josuido/keikaku/kassuikiroku/kassui_20260410.html	2026-04-24	2026-10-19 08:00	渇水対策を中止しました
 http://www.city.matsuyama.ehime.jp/bosyu/furusatowalk2026.html		2026-10-18 15:00	『坂の上の雲』のまちを歩こう27 松山ふるさとウォークの参加者を募集します
 http://www.city.matsuyama.ehime.jp/shisei/jinken/jinkenishikichosa/isikityousa.html		2026-10-16 00:30	2017（平成29）年度人権問題に関する市民意識調査の結果を公表します
-http://www.city.matsuyama.ehime.jp/shisei/kakukaichiran/siminbu/sisho.html	2026-12-21	2026-12-21 08:30	小野支所の通信回線障害が復旧し、通常どおり窓口業務を行います
-http://www.city.matsuyama.ehime.jp/kurashi/fukushi/shakai/hogo/R7kouhou.html	2026-12-21	2026-12-21 03:00	年末の生活保護相談窓口を開設します
