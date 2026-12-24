@@ -1,5 +1,5 @@
 松山市公式HP 更新情報（RSS上位30件）
-最終確認: 2026-12-24
+最終確認: 2026-12-25
 出典: https://www.city.matsuyama.ehime.jp/rss_news.xml
 日時はRSSのGMT表記
 掲載条件: ボードにはページの「更新日」が昨日または今日のものを出す。確認済みと同じ更新日の再掲や、RSSの順位の変化だけでは出さない。
@@ -19,80 +19,80 @@
 5. 2026-12-22 23:30 松山空港構内道路切替のお知らせです（2026年12月25日金曜日10時ごろ～）
    http://www.city.matsuyama.ehime.jp/kurashi/kurashi/seibi/keikaku/kuukouoshirase_R8012.html
    更新日: 2026-12-23
-6. 2026-12-21 08:30 小野支所の通信回線障害が復旧し、通常どおり窓口業務を行います
-   http://www.city.matsuyama.ehime.jp/shisei/kakukaichiran/siminbu/sisho.html
-   更新日: 2026-12-21
-7. 2026-12-21 06:30 年末年始の診療体制をお知らせします（2026年12月29日から2027年1月3日）
+6. 2026-12-21 06:30 年末年始の診療体制をお知らせします（2026年12月29日から2027年1月3日）
    http://www.city.matsuyama.ehime.jp/kurashi/iryo/kyubyokyukyu/sinryotaisei.html
    更新日: 2026-12-21
-8. 2026-12-21 06:30 オンライン診療のご案内をします（2026年12月31日8時～2027年1月4日8時）
+7. 2026-12-21 06:30 オンライン診療のご案内をします（2026年12月31日8時～2027年1月4日8時）
    http://www.city.matsuyama.ehime.jp/kurashi/iryo/kyubyokyukyu/onlineshinryou.html
    更新日: 2026-12-21
-9. 2026-12-21 03:00 年末の生活保護相談窓口を開設します
+8. 2026-12-21 03:00 年末の生活保護相談窓口を開設します
    http://www.city.matsuyama.ehime.jp/kurashi/fukushi/shakai/hogo/R7kouhou.html
    更新日: 2026-12-21
-10. 2026-12-20 15:00 令和8年（2026年）12月29日（火曜日）から令和9年（2027年）1月3日（日曜日）は松山市マイナンバーカードセンターの休業日です
+9. 2026-12-20 15:00 令和8年（2026年）12月29日（火曜日）から令和9年（2027年）1月3日（日曜日）は松山市マイナンバーカードセンターの休業日です
    http://www.city.matsuyama.ehime.jp/kurashi/tetsuzuki/mynumberseido/center-oyasumi.html
    更新日: 2026-12-21
-11. 2026-12-18 06:00 JR松山駅周辺で「つなぐ駅まち エキマチレトロ」を開催します
+10. 2026-12-18 06:00 JR松山駅周辺で「つなぐ駅まち エキマチレトロ」を開催します
    http://www.city.matsuyama.ehime.jp/shisei/machizukuri/matsuyamaeki/machidukuri/ekimachi-project.html
    更新日: 2026-12-18
-12. 2026-12-18 05:30 フリーマーケット「りっくるクルくるマーケット」を開催します
+11. 2026-12-18 05:30 フリーマーケット「りっくるクルくるマーケット」を開催します
    http://www.city.matsuyama.ehime.jp/kurashi/kurashi/seikatsu/kankyo/rikkuru_fleamarket.html
    更新日: 2026-12-18
-13. 2026-12-18 04:00 令和8年（2026年）年末の交通安全県民運動期間です
+12. 2026-12-18 04:00 令和8年（2026年）年末の交通安全県民運動期間です
    http://www.city.matsuyama.ehime.jp/kurashi/kurashi/seibi/anzen/r8nenmatsu.html
    更新日: 2026-12-18
-14. 2026-12-18 02:00 松山市人権教育研究大会を開催します
+13. 2026-12-18 02:00 松山市人権教育研究大会を開催します
    http://www.city.matsuyama.ehime.jp/shisei/jinken/kehatsukyoiku/kenkyutaikaiR8.html
    更新日: 2026-12-18
-15. 2026-12-17 23:30 松山空港駐車場の混雑緩和のためのお願いです
+14. 2026-12-17 23:30 松山空港駐車場の混雑緩和のためのお願いです
    http://www.city.matsuyama.ehime.jp/kurashi/kurashi/seibi/keikaku/R8airport.html
    更新日: 2026-12-18
-16. 2026-12-17 06:00 年末年始の上下水道に関する手続きについてお知らせします
+15. 2026-12-17 06:00 年末年始の上下水道に関する手続きについてお知らせします
    http://www.city.matsuyama.ehime.jp/kurashi/kurashi/josuido/topix/ryoukinn-nenmatu.html
    更新日: 2026-12-17
-17. 2026-12-16 03:00 令和8年度（2026年度）「松山市都市計画マスタープラン」及び「松山市立地適正化計画」に関するアンケートを実施します
+16. 2026-12-16 03:00 令和8年度（2026年度）「松山市都市計画マスタープラン」及び「松山市立地適正化計画」に関するアンケートを実施します
    http://www.city.matsuyama.ehime.jp/shisei/machizukuri/compact_network/toshimasuritteki.html
    更新日: 2026-12-16
-18. 2026-12-14 15:00 令和8年12月1日現在の松山市の人口を掲載しました
+17. 2026-12-14 15:00 令和8年12月1日現在の松山市の人口を掲載しました
    http://www.city.matsuyama.ehime.jp/shisei/tokei/toukei.html
    更新日: 2026-12-15
-19. 2026-12-14 15:00 令和9年度学校給食費「納入額決定通知書等」に掲載する広告を募集します
+18. 2026-12-14 15:00 令和9年度学校給食費「納入額決定通知書等」に掲載する広告を募集します
    http://www.city.matsuyama.ehime.jp/bosyu/kokoku/R9kyushokukoukoku.html
    更新日: 2026-12-15
-20. 2026-12-13 23:30 第38回三津の朝市「旬・鮮・味まつり」を開催します
+19. 2026-12-13 23:30 第38回三津の朝市「旬・鮮・味まつり」を開催します
    http://www.city.matsuyama.ehime.jp/kanko/event/sonota/38asaichi.html
    更新日: 2026-12-14
-21. 2026-12-11 00:00 ひきこもりに関する講演会を開催します
+20. 2026-12-11 00:00 ひきこもりに関する講演会を開催します
    http://www.city.matsuyama.ehime.jp/kurashi/iryo/hokenyobo/kokoro/hikikomori/hikikomorikouennkai.html
    更新日: 2026-12-11
-22. 2026-12-10 15:00 松山市認定地域クラブ活動の認定要件（案）に対する意見を募集します
+21. 2026-12-10 15:00 松山市認定地域クラブ活動の認定要件（案）に対する意見を募集します
    http://www.city.matsuyama.ehime.jp/kurashi/kosodate/taiiku-hoken/tyugakubukatu/chiikiclub_pubcom.html
    更新日: 2026-12-11
-23. 2026-12-08 23:30 第4回就労移行支援 OPEN DAYを開催します
+22. 2026-12-08 23:30 第4回就労移行支援 OPEN DAYを開催します
    http://www.city.matsuyama.ehime.jp/kurashi/fukushi/shogai/sonota/shurouikou_open-day4.html
    更新日: 2026-12-09
-24. 2026-12-08 23:30 松山市自殺対策推進委員会の委員を募集します
+23. 2026-12-08 23:30 松山市自殺対策推進委員会の委員を募集します
    http://www.city.matsuyama.ehime.jp/bosyu/jisatutaisakuiinn.html
    更新日: 2026-12-09
-25. 2026-12-07 01:30 第10回議会報告会の参加者を募集します
+24. 2026-12-07 01:30 第10回議会報告会の参加者を募集します
    http://www.city.matsuyama.ehime.jp/bosyu/10thgikaihoukokukai.html
    更新日: 2026-12-07
-26. 2026-12-07 01:00 令和8年度松山市消防職員（初級）採用試験の第3次試験合格者を発表します
+25. 2026-12-07 01:00 令和8年度松山市消防職員（初級）採用試験の第3次試験合格者を発表します
    http://www.city.matsuyama.ehime.jp/shisei/saiyojoho/seikibosyu/goukaku/R8sbsyokyu3.html
    更新日: 2026-12-07
-27. 2026-12-07 01:00 【令和8年度(2026年度)正規職員】事務職初級などの第3次試験合格者と実務経験者の第2次試験合格者を発表します
+26. 2026-12-07 01:00 【令和8年度(2026年度)正規職員】事務職初級などの第3次試験合格者と実務経験者の第2次試験合格者を発表します
    http://www.city.matsuyama.ehime.jp/shisei/saiyojoho/seikibosyu/goukaku/R8shokyu3.html
    更新日: 2026-12-07
-28. 2026-12-07 00:30 教育指導員（フルタイム／令和8年度(2026年度）会計年度任用職員）を募集します（教育支援センター事務所）
+27. 2026-12-07 00:30 教育指導員（フルタイム／令和8年度(2026年度）会計年度任用職員）を募集します（教育支援センター事務所）
    http://www.city.matsuyama.ehime.jp/shisei/saiyojoho/rinji/sonohoka/R8kyshien_kyouiku_1.html
    更新日: 2026-12-07
-29. 2026-12-05 20:30 第25回松山市民ペタンク大会を延期します
+28. 2026-12-05 20:30 第25回松山市民ペタンク大会を延期します
    http://www.city.matsuyama.ehime.jp/kanko/event/bunka/spocity20261206.html
    更新日: 2026-12-06
-30. 2026-12-04 01:30 令和8年度（2026年度）　12月補正予算(案)を公表します
+29. 2026-12-04 01:30 令和8年度（2026年度）　12月補正予算(案)を公表します
    http://www.city.matsuyama.ehime.jp/shisei/zaisei/yosan/R8_12hosei.html
+   更新日: 2026-12-04
+30. 2026-12-04 00:30 年末年始の海外旅行では感染症に注意しましょう
+   http://www.city.matsuyama.ehime.jp/kurashi/iryo/hokenyobo/kansensho/kaigai/kaigaikansenshou.html
    更新日: 2026-12-04
 
 【確認済み】 URL、ページの更新日、RSSのGMT、見出し。消さない。
