@@ -1,21 +1,21 @@
 松山市公式HP 更新情報（RSS上位30件）
-最終確認: 2026-12-25
+最終確認: 2026-12-26
 出典: https://www.city.matsuyama.ehime.jp/rss_news.xml
 日時はRSSのGMT表記
 掲載条件: ボードにはページの「更新日」が昨日または今日のものを出す。確認済みと同じ更新日の再掲や、RSSの順位の変化だけでは出さない。
 
-1. 2026-12-25 07:00 松山市滞納整理システム構築業務委託に関する公募プロポーザル方式に実施について、次のとおり募集します
+1. 2026-12-25 15:00 松山市民会館の閉館時期の延期について
+   http://www.city.matsuyama.ehime.jp/shisetsu/bunka/simin.html
+   更新日: 2026-12-26
+2. 2026-12-25 07:00 松山市滞納整理システム構築業務委託に関する公募プロポーザル方式に実施について、次のとおり募集します
    http://www.city.matsuyama.ehime.jp/shisei/denshinyusatsu/gyoumuitaku/info/r8itaku/tainousisutemurfp.html
    更新日: 2026-12-25
-2. 2026-12-25 03:00 松山市役所オープン・カンパニー（1月）を実施します（人事課）
+3. 2026-12-25 03:00 松山市役所オープン・カンパニー（1月）を実施します（人事課）
    http://www.city.matsuyama.ehime.jp/bosyu/R8opencompany1.html
    更新日: 2026-12-25
-3. 2026-12-25 01:00 作業員（障がい者／会計年度任用職員）を募集します（人事課）
+4. 2026-12-25 01:00 作業員（障がい者／会計年度任用職員）を募集します（人事課）
    http://www.city.matsuyama.ehime.jp/shisei/saiyojoho/rinji/sagyouin/R902sagyouin.html
    更新日: 2026-12-25
-4. 2026-12-23 15:00 松山市内や近隣市町の文化施設ガイドブックを掲載しました
-   http://www.city.matsuyama.ehime.jp/shisetsu/bunka/simin/siminnkaikandaitaisi.html
-   更新日: 2026-12-24
 5. 2026-12-23 04:00 令和9年（2027年）1月　地域包括支援センター行事予定を掲載しました
    http://www.city.matsuyama.ehime.jp/kurashi/kaigohoken/koureisyashien/shien_center/hokatsuevent/202701_gyoujiyotei.html
    更新日: 2026-12-23
@@ -96,6 +96,9 @@
    更新日: 2026-12-07
 
 【確認済み】 URL、ページの更新日、RSSのGMT、見出し。消さない。
+http://www.city.matsuyama.ehime.jp/shisei/denshinyusatsu/gyoumuitaku/info/r8itaku/tainousisutemurfp.html	2026-12-25	2026-12-25 07:00	松山市滞納整理システム構築業務委託に関する公募プロポーザル方式に実施について、次のとおり募集します
+http://www.city.matsuyama.ehime.jp/bosyu/R8opencompany1.html	2026-12-25	2026-12-25 03:00	松山市役所オープン・カンパニー（1月）を実施します（人事課）
+http://www.city.matsuyama.ehime.jp/shisei/saiyojoho/rinji/sagyouin/R902sagyouin.html	2026-12-25	2026-12-25 01:00	作業員（障がい者／会計年度任用職員）を募集します（人事課）
 http://www.city.matsuyama.ehime.jp/shisetsu/bunka/simin/siminnkaikandaitaisi.html	2026-12-24	2026-12-23 15:00	松山市内や近隣市町の文化施設ガイドブックを掲載しました
 http://www.city.matsuyama.ehime.jp/kurashi/kaigohoken/koureisyashien/shien_center/hokatsuevent/202701_gyoujiyotei.html	2026-12-23	2026-12-23 04:00	令和9年（2027年）1月　地域包括支援センター行事予定を掲載しました
 http://www.city.matsuyama.ehime.jp/shisei/saiyojoho/seikibosyu/goukaku/R8tuunen9_2.html	2026-12-23	2026-12-23 01:00	【令和8年度(2026年度)正規職員】技術職上級採用試験（通年）の合格者を発表します【9月・10月申込分】
@@ -228,6 +231,4 @@ http://www.city.matsuyama.ehime.jp/bosyu/cyclerogaining2026.html	2026-10-16	2026
 http://www.city.matsuyama.ehime.jp/kurashi/kurashi/josuido/keikaku/kassuikiroku/kassui_20260410.html	2026-04-24	2026-10-19 08:00	渇水対策を中止しました
 http://www.city.matsuyama.ehime.jp/bosyu/furusatowalk2026.html		2026-10-18 15:00	『坂の上の雲』のまちを歩こう27 松山ふるさとウォークの参加者を募集します
 http://www.city.matsuyama.ehime.jp/shisei/jinken/jinkenishikichosa/isikityousa.html		2026-10-16 00:30	2017（平成29）年度人権問題に関する市民意識調査の結果を公表します
-http://www.city.matsuyama.ehime.jp/shisei/denshinyusatsu/gyoumuitaku/info/r8itaku/tainousisutemurfp.html	2026-12-25	2026-12-25 07:00	松山市滞納整理システム構築業務委託に関する公募プロポーザル方式に実施について、次のとおり募集します
-http://www.city.matsuyama.ehime.jp/bosyu/R8opencompany1.html	2026-12-25	2026-12-25 03:00	松山市役所オープン・カンパニー（1月）を実施します（人事課）
-http://www.city.matsuyama.ehime.jp/shisei/saiyojoho/rinji/sagyouin/R902sagyouin.html	2026-12-25	2026-12-25 01:00	作業員（障がい者／会計年度任用職員）を募集します（人事課）
+http://www.city.matsuyama.ehime.jp/shisetsu/bunka/simin.html	2026-12-26	2026-12-25 15:00	松山市民会館の閉館時期の延期について
